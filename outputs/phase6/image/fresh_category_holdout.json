@@ -1,0 +1,146 @@
+{
+  "category": "Hotels & Accommodations",
+  "seed": 606,
+  "count": 88,
+  "review_groups": 58,
+  "genuine": 40,
+  "manipulated": 48,
+  "test_scope": "New category, same source benchmark; not independent production evidence. Intervals cluster-resample review groups, not individual images.",
+  "models": {
+    "incumbent": {
+      "spec": {
+        "name": "efficientnet_b0_augmented_genuine",
+        "feature_sources": [
+          "efficientnet_b0"
+        ],
+        "threshold": 0.7634571739314832,
+        "quality": 90,
+        "size": 320,
+        "warning": "Research only. No refund decision."
+      },
+      "views": {
+        "standard": {
+          "n": 88,
+          "auc": 0.6411458333333333,
+          "average_precision": 0.6988241389397023,
+          "accuracy": 0.4772727272727273,
+          "precision": 1.0,
+          "recall": 0.041666666666666664,
+          "f1": 0.08,
+          "false_positive_rate": 0.0,
+          "confusion_real_ai": [
+            [
+              40,
+              0
+            ],
+            [
+              46,
+              2
+            ]
+          ],
+          "damaged_genuine_fpr": 0.0,
+          "unseen_generator_recall": 0.0,
+          "cluster_bootstrap_auc_95pct": [
+            0.5256029810298103,
+            0.7458171981269807
+          ]
+        },
+        "stress": {
+          "n": 88,
+          "auc": 0.646875,
+          "average_precision": 0.7011685058295242,
+          "accuracy": 0.4659090909090909,
+          "precision": 1.0,
+          "recall": 0.020833333333333332,
+          "f1": 0.04081632653061224,
+          "false_positive_rate": 0.0,
+          "confusion_real_ai": [
+            [
+              40,
+              0
+            ],
+            [
+              47,
+              1
+            ]
+          ],
+          "damaged_genuine_fpr": 0.0,
+          "unseen_generator_recall": 0.0,
+          "cluster_bootstrap_auc_95pct": [
+            0.5297598166407196,
+            0.7524676475832922
+          ]
+        }
+      }
+    },
+    "candidate": {
+      "spec": {
+        "name": "all_logistic",
+        "feature_sources": [
+          "efficientnet_b0",
+          "frequency",
+          "resnet50",
+          "convnext_tiny"
+        ],
+        "threshold": 0.7812122096772369,
+        "quality": 90,
+        "size": 320,
+        "warning": "Experimental candidate. No refund decisions."
+      },
+      "views": {
+        "standard": {
+          "n": 88,
+          "auc": 0.609375,
+          "average_precision": 0.65462987592505,
+          "accuracy": 0.45454545454545453,
+          "precision": 0.5,
+          "recall": 0.020833333333333332,
+          "f1": 0.04,
+          "false_positive_rate": 0.025,
+          "confusion_real_ai": [
+            [
+              39,
+              1
+            ],
+            [
+              47,
+              1
+            ]
+          ],
+          "damaged_genuine_fpr": 0.05,
+          "unseen_generator_recall": 0.0,
+          "cluster_bootstrap_auc_95pct": [
+            0.49767269163763067,
+            0.7146970397779834
+          ]
+        },
+        "stress": {
+          "n": 88,
+          "auc": 0.5942708333333333,
+          "average_precision": 0.6410133290787409,
+          "accuracy": 0.4659090909090909,
+          "precision": 1.0,
+          "recall": 0.020833333333333332,
+          "f1": 0.04081632653061224,
+          "false_positive_rate": 0.0,
+          "confusion_real_ai": [
+            [
+              40,
+              0
+            ],
+            [
+              47,
+              1
+            ]
+          ],
+          "damaged_genuine_fpr": 0.0,
+          "unseen_generator_recall": 0.0,
+          "cluster_bootstrap_auc_95pct": [
+            0.48423067895533267,
+            0.7110675888439046
+          ]
+        }
+      }
+    }
+  }
+}

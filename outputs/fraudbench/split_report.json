@@ -1,0 +1,150 @@
+{
+  "input": 800,
+  "kept": 800,
+  "exact_duplicates_dropped": 0,
+  "conflicting_exact_labels_dropped": 0,
+  "review_groups": 141,
+  "merged_groups": 141,
+  "seed": 42,
+  "held_out_generator": "wan2.7-image-pro",
+  "counts": [
+    {
+      "split": "excluded_holdout",
+      "condition": "DeepFake",
+      "generator": "wan2.7-image-pro",
+      "n": 81
+    },
+    {
+      "split": "test",
+      "condition": "DeepFake",
+      "generator": "gpt-image-2",
+      "n": 19
+    },
+    {
+      "split": "test",
+      "condition": "DeepFake",
+      "generator": "grok-imagine-image",
+      "n": 19
+    },
+    {
+      "split": "test",
+      "condition": "DeepFake",
+      "generator": "nano-banana-2",
+      "n": 19
+    },
+    {
+      "split": "test",
+      "condition": "DeepFake",
+      "generator": "qwen-image-2.0-pro",
+      "n": 19
+    },
+    {
+      "split": "test",
+      "condition": "DeepFake",
+      "generator": "qwen-image-edit-max",
+      "n": 19
+    },
+    {
+      "split": "test",
+      "condition": "DeepFake",
+      "generator": "wan2.7-image-pro",
+      "n": 19
+    },
+    {
+      "split": "test",
+      "condition": "Negative",
+      "generator": "camera",
+      "n": 24
+    },
+    {
+      "split": "test",
+      "condition": "Positive",
+      "generator": "camera",
+      "n": 19
+    },
+    {
+      "split": "train",
+      "condition": "DeepFake",
+      "generator": "gpt-image-2",
+      "n": 56
+    },
+    {
+      "split": "train",
+      "condition": "DeepFake",
+      "generator": "grok-imagine-image",
+      "n": 56
+    },
+    {
+      "split": "train",
+      "condition": "DeepFake",
+      "generator": "nano-banana-2",
+      "n": 56
+    },
+    {
+      "split": "train",
+      "condition": "DeepFake",
+      "generator": "qwen-image-2.0-pro",
+      "n": 56
+    },
+    {
+      "split": "train",
+      "condition": "DeepFake",
+      "generator": "qwen-image-edit-max",
+      "n": 56
+    },
+    {
+      "split": "train",
+      "condition": "Negative",
+      "generator": "camera",
+      "n": 56
+    },
+    {
+      "split": "train",
+      "condition": "Positive",
+      "generator": "camera",
+      "n": 56
+    },
+    {
+      "split": "val",
+      "condition": "DeepFake",
+      "generator": "gpt-image-2",
+      "n": 25
+    },
+    {
+      "split": "val",
+      "condition": "DeepFake",
+      "generator": "grok-imagine-image",
+      "n": 25
+    },
+    {
+      "split": "val",
+      "condition": "DeepFake",
+      "generator": "nano-banana-2",
+      "n": 25
+    },
+    {
+      "split": "val",
+      "condition": "DeepFake",
+      "generator": "qwen-image-2.0-pro",
+      "n": 25
+    },
+    {
+      "split": "val",
+      "condition": "DeepFake",
+      "generator": "qwen-image-edit-max",
+      "n": 25
+    },
+    {
+      "split": "val",
+      "condition": "Negative",
+      "generator": "camera",
+      "n": 20
+    },
+    {
+      "split": "val",
+      "condition": "Positive",
+      "generator": "camera",
+      "n": 25
+    }
+  ]
+}

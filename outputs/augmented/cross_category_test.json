@@ -1,0 +1,29 @@
+{
+  "category": "Grocery & Gourmet Food",
+  "selected_model": "efficientnet_b0_augmented_genuine",
+  "threshold": 0.7634571739314832,
+  "seed": 206,
+  "metrics": {
+    "n": 76,
+    "auc": 0.6527777777777778,
+    "average_precision": 0.620089604987986,
+    "accuracy": 0.5394736842105263,
+    "precision": 0.6666666666666666,
+    "recall": 0.05555555555555555,
+    "f1": 0.10256410256410256,
+    "false_positive_rate": 0.025,
+    "confusion_real_ai": [
+      [
+        39,
+        1
+      ],
+      [
+        34,
+        2
+      ]
+    ]
+  },
+  "genuine_damaged_fpr": 0.05,
+  "unseen_generator_recall": 0.0,
+  "warning": "Small held-out category from the same benchmark; not an independent production validation."
+}

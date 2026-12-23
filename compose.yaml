@@ -1,0 +1,13 @@
+services:
+  claimguard:
+    build: .
+    ports:
+      # Do not publish this demonstrator to the Internet or a LAN.
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - claimguard-data:/app/runtime
+    restart: "no"
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  claimguard-data:

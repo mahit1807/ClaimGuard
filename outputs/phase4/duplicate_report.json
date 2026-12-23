@@ -1,0 +1,79 @@
+{
+  "method": "SHA256 raw and decoded pixels; rotation/crop-aware pHash and dHash",
+  "validation_review_groups": 29,
+  "test_review_groups": 29,
+  "selection": "Maximize validation recall with <=1% false match per unrelated pair; prefer fewer false matches on ties.",
+  "validation": {
+    "threshold": 11,
+    "positive_pairs": 145,
+    "matched_pairs": 145,
+    "recall": 1.0,
+    "negative_pairs": 4060,
+    "false_matches": 0,
+    "false_match_rate": 0.0,
+    "by_variation": {
+      "brightness_adjusted": {
+        "matched": 29,
+        "total": 29,
+        "recall": 1.0
+      },
+      "cropped": {
+        "matched": 29,
+        "total": 29,
+        "recall": 1.0
+      },
+      "exact": {
+        "matched": 29,
+        "total": 29,
+        "recall": 1.0
+      },
+      "jpeg_resize": {
+        "matched": 29,
+        "total": 29,
+        "recall": 1.0
+      },
+      "rotated": {
+        "matched": 29,
+        "total": 29,
+        "recall": 1.0
+      }
+    }
+  },
+  "test": {
+    "threshold": 11,
+    "positive_pairs": 145,
+    "matched_pairs": 131,
+    "recall": 0.903448275862069,
+    "negative_pairs": 4060,
+    "false_matches": 0,
+    "false_match_rate": 0.0,
+    "by_variation": {
+      "brightness_adjusted": {
+        "matched": 29,
+        "total": 29,
+        "recall": 1.0
+      },
+      "cropped": {
+        "matched": 15,
+        "total": 29,
+        "recall": 0.5172413793103449
+      },
+      "exact": {
+        "matched": 29,
+        "total": 29,
+        "recall": 1.0
+      },
+      "jpeg_resize": {
+        "matched": 29,
+        "total": 29,
+        "recall": 1.0
+      },
+      "rotated": {
+        "matched": 29,
+        "total": 29,
+        "recall": 1.0
+      }
+    }
+  },
+  "warning": "Test uses transformations of genuine benchmark photographs. Unrelated pairs are not independent. Similarity is not fraud proof."
+}

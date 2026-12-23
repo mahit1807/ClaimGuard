@@ -1,0 +1,190 @@
+{
+  "dataset": "TristanYan/FraudBench",
+  "revision": "27d94c1a4c4b087845f8a8e916473cdd6a5c6011",
+  "total": 800,
+  "unique_pixel_digests": 800,
+  "conditions": {
+    "DeepFake": {
+      "images": 600,
+      "unique_review_groups": 78,
+      "width_range": [
+        688,
+        3051
+      ],
+      "height_range": [
+        672,
+        3015
+      ],
+      "median_width": 941.0,
+      "median_height": 1184.0,
+      "square_fraction": 0.03,
+      "file_extensions": {
+        ".jpg": 600
+      }
+    },
+    "Negative": {
+      "images": 100,
+      "unique_review_groups": 63,
+      "width_range": [
+        887,
+        1920
+      ],
+      "height_range": [
+        1440,
+        1920
+      ],
+      "median_width": 1440.0,
+      "median_height": 1920.0,
+      "square_fraction": 0.03,
+      "file_extensions": {
+        ".jpg": 100
+      }
+    },
+    "Positive": {
+      "images": 100,
+      "unique_review_groups": 78,
+      "width_range": [
+        498,
+        1920
+      ],
+      "height_range": [
+        540,
+        1920
+      ],
+      "median_width": 1440.0,
+      "median_height": 1920.0,
+      "square_fraction": 0.03,
+      "file_extensions": {
+        ".jpg": 100
+      }
+    }
+  },
+  "generators": {
+    "camera": {
+      "images": 200,
+      "unique_review_groups": 141,
+      "width_range": [
+        498,
+        1920
+      ],
+      "height_range": [
+        540,
+        1920
+      ],
+      "median_width": 1440.0,
+      "median_height": 1920.0,
+      "square_fraction": 0.03,
+      "file_extensions": {
+        ".jpg": 200
+      }
+    },
+    "gpt-image-2": {
+      "images": 100,
+      "unique_review_groups": 78,
+      "width_range": [
+        852,
+        1870
+      ],
+      "height_range": [
+        841,
+        1846
+      ],
+      "median_width": 1086.0,
+      "median_height": 1448.0,
+      "square_fraction": 0.03,
+      "file_extensions": {
+        ".jpg": 100
+      }
+    },
+    "grok-imagine-image": {
+      "images": 100,
+      "unique_review_groups": 78,
+      "width_range": [
+        688,
+        1520
+      ],
+      "height_range": [
+        672,
+        1504
+      ],
+      "median_width": 880.0,
+      "median_height": 1168.0,
+      "square_fraction": 0.03,
+      "file_extensions": {
+        ".jpg": 100
+      }
+    },
+    "nano-banana-2": {
+      "images": 100,
+      "unique_review_groups": 78,
+      "width_range": [
+        704,
+        1529
+      ],
+      "height_range": [
+        688,
+        1527
+      ],
+      "median_width": 896.0,
+      "median_height": 1195.0,
+      "square_fraction": 0.03,
+      "file_extensions": {
+        ".jpg": 100
+      }
+    },
+    "qwen-image-2.0-pro": {
+      "images": 100,
+      "unique_review_groups": 78,
+      "width_range": [
+        704,
+        1536
+      ],
+      "height_range": [
+        672,
+        1504
+      ],
+      "median_width": 896.0,
+      "median_height": 1184.0,
+      "square_fraction": 0.03,
+      "file_extensions": {
+        ".jpg": 100
+      }
+    },
+    "qwen-image-edit-max": {
+      "images": 100,
+      "unique_review_groups": 78,
+      "width_range": [
+        704,
+        1536
+      ],
+      "height_range": [
+        672,
+        1504
+      ],
+      "median_width": 896.0,
+      "median_height": 1184.0,
+      "square_fraction": 0.03,
+      "file_extensions": {
+        ".jpg": 100
+      }
+    },
+    "wan2.7-image-pro": {
+      "images": 100,
+      "unique_review_groups": 78,
+      "width_range": [
+        1390,
+        3051
+      ],
+      "height_range": [
+        1373,
+        3015
+      ],
+      "median_width": 1773.0,
+      "median_height": 2364.0,
+      "square_fraction": 0.03,
+      "file_extensions": {
+        ".jpg": 100
+      }
+    }
+  }
+}

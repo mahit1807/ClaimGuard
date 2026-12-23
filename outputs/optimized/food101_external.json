@@ -1,0 +1,11 @@
+{
+  "source": "ethz/food101",
+  "split": "validation",
+  "n": 60,
+  "distinct_food_labels": 12,
+  "selected_model": "efficientnet_b0",
+  "threshold": 0.8340297082496236,
+  "false_flags": 15,
+  "false_flag_rate": 0.25,
+  "warning": "Small sample of source-labelled genuine food photos, not actual refund evidence or a representative production sample. No external AI images."
+}

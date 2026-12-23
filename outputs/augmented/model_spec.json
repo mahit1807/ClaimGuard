@@ -1,0 +1,10 @@
+{
+  "name": "efficientnet_b0_augmented_genuine",
+  "feature_sources": [
+    "efficientnet_b0"
+  ],
+  "threshold": 0.7634571739314832,
+  "quality": 90,
+  "size": 320,
+  "warning": "Research only. No refund decision."
+}

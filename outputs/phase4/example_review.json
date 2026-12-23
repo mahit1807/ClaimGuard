@@ -1,0 +1,291 @@
+{
+  "mode": "Two different synthetic orders with same research photo; intentional integration test.",
+  "reviews": [
+    {
+      "claim_id": "LIVE-376efebd31274829",
+      "order_id": "O0100000",
+      "submitted_at": 1767225660,
+      "customer_id": "C03417",
+      "restaurant_id": "R0093",
+      "claim_status": "pending_review",
+      "requested_rupees": 97.7,
+      "image": {
+        "score": 0.9574047903303333,
+        "image_review_flag": true,
+        "duplicate_matches": [],
+        "note": "Image scores and matches require review. Raw uploads are not retained in this CLI."
+      },
+      "customer_profile": {
+        "orders": 15,
+        "orders_90d": 9,
+        "avg_delay_90d": 0.1111111111111111,
+        "total_paise": 816585,
+        "claims": 1,
+        "claims_90d": 1,
+        "fraud_confirmed": 0,
+        "valid_confirmed": 1,
+        "inconclusive": 0,
+        "pending": 0,
+        "refund_paise": 61013,
+        "claim_orders_90d": 1,
+        "claim_rate_90d": 0.06896551724137931,
+        "confirmed_fraud_rate": 0.045454545454545456,
+        "confirmed_valid_rate": 0.6666666666666666,
+        "known_adjudications": 1
+      },
+      "restaurant_profile": {
+        "orders": 1424,
+        "orders_90d": 343,
+        "avg_delay_90d": 4.521865889212828,
+        "total_paise": 68334999,
+        "claims": 46,
+        "claims_90d": 9,
+        "fraud_confirmed": 9,
+        "valid_confirmed": 31,
+        "inconclusive": 5,
+        "pending": 1,
+        "refund_paise": 891030,
+        "claim_orders_90d": 9,
+        "claim_rate_90d": 0.027548209366391185,
+        "confirmed_fraud_rate": 0.17272727272727273,
+        "confirmed_valid_rate": 0.6808510638297872,
+        "known_adjudications": 45
+      },
+      "risk": {
+        "review_score": 0.7012322979949857,
+        "review_threshold": 0.6012606664377099,
+        "priority": "manual_review_priority",
+        "model": "late_fusion",
+        "explanation": [
+          {
+            "modality": "behavior",
+            "weight": 0.5,
+            "component_score": 0.7368256449699402,
+            "weighted_score": 0.3684128224849701,
+            "top_features": [
+              {
+                "feature": "claim_delay_hours",
+                "value": 0.24333333333333335,
+                "log_odds_contribution": 0.6298709511756897
+              },
+              {
+                "feature": "restaurant_claim_rate_90d",
+                "value": 0.027548209366391185,
+                "log_odds_contribution": 0.4103357493877411
+              },
+              {
+                "feature": "customer_confirmed_valid_rate",
+                "value": 0.6666666666666666,
+                "log_odds_contribution": -0.17710340023040771
+              },
+              {
+                "feature": "order_value_rupees",
+                "value": 150.32,
+                "log_odds_contribution": -0.13867728412151337
+              },
+              {
+                "feature": "delay_minutes",
+                "value": 4.0,
+                "log_odds_contribution": 0.10228032618761063
+              },
+              {
+                "feature": "customer_confirmed_fraud_rate",
+                "value": 0.045454545454545456,
+                "log_odds_contribution": -0.0954667404294014
+              }
+            ]
+          },
+          {
+            "modality": "image",
+            "weight": 0.25,
+            "component_score": 0.8823851341332094,
+            "weighted_score": 0.22059628353330235,
+            "top_features": [
+              {
+                "feature": "image_score",
+                "value": 0.9574047903303333,
+                "log_odds_contribution": 2.1610054522547557
+              },
+              {
+                "feature": "has_image",
+                "value": 1.0,
+                "log_odds_contribution": 0.1564091935364903
+              }
+            ]
+          },
+          {
+            "modality": "duplicate",
+            "weight": 0.25,
+            "component_score": 0.4488927679068525,
+            "weighted_score": 0.11222319197671313,
+            "top_features": [
+              {
+                "feature": "duplicate_similarity",
+                "value": 0.0,
+                "log_odds_contribution": -0.06434285968783059
+              },
+              {
+                "feature": "has_duplicate",
+                "value": 0.0,
+                "log_odds_contribution": -0.04637840923794886
+              }
+            ]
+          }
+        ],
+        "warning": "Research prototype trained on simulated histories. Score is uncalibrated; every refund remains subject to review."
+      },
+      "operator_flags": [
+        "image provenance concern"
+      ],
+      "warning": "Simulated transaction history, experimental image model, and no automatic refund decision."
+    },
+    {
+      "claim_id": "LIVE-2faf60cb619e4321",
+      "order_id": "O0099998",
+      "submitted_at": 1767225720,
+      "customer_id": "C02350",
+      "restaurant_id": "R0018",
+      "claim_status": "pending_review",
+      "requested_rupees": 382.77,
+      "image": {
+        "score": 0.9574047903303333,
+        "image_review_flag": true,
+        "duplicate_matches": [
+          {
+            "evidence_id": "E-d414bdb03e354bba",
+            "claim_id": "LIVE-376efebd31274829",
+            "order_id": "O0100000",
+            "distance": 0,
+            "same_bytes": true,
+            "same_pixels": true
+          }
+        ],
+        "note": "Image scores and matches require review. Raw uploads are not retained in this CLI."
+      },
+      "customer_profile": {
+        "orders": 60,
+        "orders_90d": 21,
+        "avg_delay_90d": 3.380952380952381,
+        "total_paise": 2746126,
+        "claims": 4,
+        "claims_90d": 2,
+        "fraud_confirmed": 0,
+        "valid_confirmed": 3,
+        "inconclusive": 1,
+        "pending": 0,
+        "refund_paise": 56974,
+        "claim_orders_90d": 2,
+        "claim_rate_90d": 0.07317073170731707,
+        "confirmed_fraud_rate": 0.03571428571428571,
+        "confirmed_valid_rate": 0.6666666666666666,
+        "known_adjudications": 4
+      },
+      "restaurant_profile": {
+        "orders": 1757,
+        "orders_90d": 398,
+        "avg_delay_90d": 6.474874371859296,
+        "total_paise": 83509189,
+        "claims": 46,
+        "claims_90d": 10,
+        "fraud_confirmed": 12,
+        "valid_confirmed": 32,
+        "inconclusive": 2,
+        "pending": 0,
+        "refund_paise": 1085402,
+        "claim_orders_90d": 10,
+        "claim_rate_90d": 0.02631578947368421,
+        "confirmed_fraud_rate": 0.22321428571428573,
+        "confirmed_valid_rate": 0.6875,
+        "known_adjudications": 46
+      },
+      "risk": {
+        "review_score": 0.8111767631618432,
+        "review_threshold": 0.6012606664377099,
+        "priority": "manual_review_priority",
+        "model": "late_fusion",
+        "explanation": [
+          {
+            "modality": "behavior",
+            "weight": 0.5,
+            "component_score": 0.7259610295295715,
+            "weighted_score": 0.36298051476478577,
+            "top_features": [
+              {
+                "feature": "claim_delay_hours",
+                "value": 0.31166666666666665,
+                "log_odds_contribution": 0.5432925820350647
+              },
+              {
+                "feature": "restaurant_claim_rate_90d",
+                "value": 0.02631578947368421,
+                "log_odds_contribution": 0.4603273272514343
+              },
+              {
+                "feature": "customer_confirmed_fraud_rate",
+                "value": 0.03571428571428571,
+                "log_odds_contribution": -0.20315024256706238
+              },
+              {
+                "feature": "customer_confirmed_valid_rate",
+                "value": 0.6666666666666666,
+                "log_odds_contribution": -0.1636079102754593
+              },
+              {
+                "feature": "reason_late_delivery",
+                "value": 0.0,
+                "log_odds_contribution": 0.10648330301046371
+              },
+              {
+                "feature": "order_value_rupees",
+                "value": 588.88,
+                "log_odds_contribution": 0.09534107148647308
+              }
+            ]
+          },
+          {
+            "modality": "image",
+            "weight": 0.25,
+            "component_score": 0.8823851341332094,
+            "weighted_score": 0.22059628353330235,
+            "top_features": [
+              {
+                "feature": "image_score",
+                "value": 0.9574047903303333,
+                "log_odds_contribution": 2.1610054522547557
+              },
+              {
+                "feature": "has_image",
+                "value": 1.0,
+                "log_odds_contribution": 0.1564091935364903
+              }
+            ]
+          },
+          {
+            "modality": "duplicate",
+            "weight": 0.25,
+            "component_score": 0.9103998594550198,
+            "weighted_score": 0.22759996486375494,
+            "top_features": [
+              {
+                "feature": "duplicate_similarity",
+                "value": 1.0,
+                "log_odds_contribution": 1.4252627754838656
+              },
+              {
+                "feature": "has_duplicate",
+                "value": 1.0,
+                "log_odds_contribution": 0.9876883448822441
+              }
+            ]
+          }
+        ],
+        "warning": "Research prototype trained on simulated histories. Score is uncalibrated; every refund remains subject to review."
+      },
+      "operator_flags": [
+        "image provenance concern",
+        "similar evidence on earlier order"
+      ],
+      "warning": "Simulated transaction history, experimental image model, and no automatic refund decision."
+    }
+  ]
+}

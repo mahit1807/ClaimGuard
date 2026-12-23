@@ -1,0 +1,10 @@
+{
+  "name": "efficientnet_b0",
+  "feature_sources": [
+    "efficientnet_b0"
+  ],
+  "threshold": 0.8340297082496236,
+  "quality": 90,
+  "size": 320,
+  "warning": "Research only; scores are not calibrated fraud probabilities. Do not deny refunds from image scores."
+}

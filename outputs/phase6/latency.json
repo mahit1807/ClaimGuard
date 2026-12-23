@@ -1,0 +1,14 @@
+{
+  "mode": "local TestClient; no network; single serial request; generated software test JPEGs; actual model and database",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "samples": 15,
+  "fixture_size": [
+    250,
+    200
+  ],
+  "first_upload_ms": 2045.8,
+  "warm_samples": 14,
+  "warm_p50_ms": 36.7,
+  "warm_p95_ms": 44.6,
+  "warning": "Small environment-specific timing sample; no GPU or concurrent load benchmark; not a production SLA."
+}

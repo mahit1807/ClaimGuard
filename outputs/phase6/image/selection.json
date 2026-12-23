@@ -1,0 +1,1870 @@
+{
+  "method": "Texture/CNN feature comparison; fixed validation selection, no test fitting.",
+  "selection_rule": "Maximum worst-view recall subject to <=5% FPR in both validation domains and <=10% damaged genuine FPR; tie-break mean validation AUROC.",
+  "data": {
+    "fraudbench_train": 392,
+    "fraudbench_validation": 170,
+    "fraudbench_test": 157,
+    "food101_train": 120,
+    "food101_validation": 40
+  },
+  "selected": {
+    "name": "all_logistic",
+    "sources": [
+      "efficientnet_b0",
+      "frequency",
+      "resnet50",
+      "convnext_tiny"
+    ],
+    "parameter": 0.01,
+    "threshold": 0.7812122096772369,
+    "validation": {
+      "standard": {
+        "n": 170,
+        "auc": 0.8104888888888889,
+        "average_precision": 0.9222238679352167,
+        "accuracy": 0.5823529411764706,
+        "precision": 0.9655172413793104,
+        "recall": 0.448,
+        "f1": 0.6120218579234973,
+        "false_positive_rate": 0.044444444444444446,
+        "confusion_real_ai": [
+          [
+            43,
+            2
+          ],
+          [
+            69,
+            56
+          ]
+        ]
+      },
+      "stress": {
+        "n": 170,
+        "auc": 0.7941333333333334,
+        "average_precision": 0.9176920671428905,
+        "accuracy": 0.5764705882352941,
+        "precision": 0.9649122807017544,
+        "recall": 0.44,
+        "f1": 0.6043956043956044,
+        "false_positive_rate": 0.044444444444444446,
+        "confusion_real_ai": [
+          [
+            43,
+            2
+          ],
+          [
+            70,
+            55
+          ]
+        ]
+      }
+    },
+    "food101_validation_fpr": {
+      "standard": 0.0,
+      "stress": 0.0
+    },
+    "damaged_genuine_validation_fpr": {
+      "standard": 0.05,
+      "stress": 0.05
+    },
+    "objective": [
+      0.44,
+      0.8023111111111112
+    ],
+    "eligible": true
+  },
+  "candidates": [
+    {
+      "name": "incumbent_original",
+      "sources": [
+        "efficientnet_b0"
+      ],
+      "parameter": null,
+      "threshold": 0.7634571739314832,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.7692444444444445,
+          "average_precision": 0.9116997639005037,
+          "accuracy": 0.5352941176470588,
+          "precision": 0.96,
+          "recall": 0.384,
+          "f1": 0.5485714285714286,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              77,
+              48
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7642666666666665,
+          "average_precision": 0.9111743872093283,
+          "accuracy": 0.5529411764705883,
+          "precision": 0.9622641509433962,
+          "recall": 0.408,
+          "f1": 0.5730337078651685,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              74,
+              51
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.025,
+        "stress": 0.025
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "objective": [
+        0.384,
+        0.7667555555555555
+      ],
+      "eligible": true
+    },
+    {
+      "name": "incumbent_retuned",
+      "sources": [
+        "efficientnet_b0"
+      ],
+      "parameter": null,
+      "threshold": 0.7634571739314832,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.7692444444444445,
+          "average_precision": 0.9116997639005037,
+          "accuracy": 0.5352941176470588,
+          "precision": 0.96,
+          "recall": 0.384,
+          "f1": 0.5485714285714286,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              77,
+              48
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7642666666666665,
+          "average_precision": 0.9111743872093283,
+          "accuracy": 0.5529411764705883,
+          "precision": 0.9622641509433962,
+          "recall": 0.408,
+          "f1": 0.5730337078651685,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              74,
+              51
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.025,
+        "stress": 0.025
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "objective": [
+        0.384,
+        0.7667555555555555
+      ],
+      "eligible": true
+    },
+    {
+      "name": "efficientnet_logistic",
+      "sources": [
+        "efficientnet_b0"
+      ],
+      "parameter": 0.001,
+      "threshold": 0.7032793290715351,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.7432888888888889,
+          "average_precision": 0.8907064224147281,
+          "accuracy": 0.48823529411764705,
+          "precision": 0.975,
+          "recall": 0.312,
+          "f1": 0.4727272727272727,
+          "false_positive_rate": 0.022222222222222223,
+          "confusion_real_ai": [
+            [
+              44,
+              1
+            ],
+            [
+              86,
+              39
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7450666666666667,
+          "average_precision": 0.8907718783657208,
+          "accuracy": 0.5058823529411764,
+          "precision": 0.9555555555555556,
+          "recall": 0.344,
+          "f1": 0.5058823529411764,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              82,
+              43
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.025,
+        "stress": 0.025
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "objective": [
+        0.312,
+        0.7441777777777778
+      ],
+      "eligible": true
+    },
+    {
+      "name": "efficientnet_logistic",
+      "sources": [
+        "efficientnet_b0"
+      ],
+      "parameter": 0.01,
+      "threshold": 0.7634571739314832,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.7692444444444445,
+          "average_precision": 0.9116997639005037,
+          "accuracy": 0.5352941176470588,
+          "precision": 0.96,
+          "recall": 0.384,
+          "f1": 0.5485714285714286,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              77,
+              48
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7642666666666665,
+          "average_precision": 0.9111743872093283,
+          "accuracy": 0.5529411764705883,
+          "precision": 0.9622641509433962,
+          "recall": 0.408,
+          "f1": 0.5730337078651685,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              74,
+              51
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.025,
+        "stress": 0.025
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "objective": [
+        0.384,
+        0.7667555555555555
+      ],
+      "eligible": true
+    },
+    {
+      "name": "efficientnet_logistic",
+      "sources": [
+        "efficientnet_b0"
+      ],
+      "parameter": 0.1,
+      "threshold": 0.9255755805754374,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.7438222222222222,
+          "average_precision": 0.8990053355993561,
+          "accuracy": 0.5470588235294118,
+          "precision": 0.9615384615384616,
+          "recall": 0.4,
+          "f1": 0.5649717514124294,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              75,
+              50
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7392000000000001,
+          "average_precision": 0.8960432279766315,
+          "accuracy": 0.5352941176470588,
+          "precision": 0.96,
+          "recall": 0.384,
+          "f1": 0.5485714285714286,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              77,
+              48
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.025,
+        "stress": 0.025
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "objective": [
+        0.384,
+        0.7415111111111111
+      ],
+      "eligible": true
+    },
+    {
+      "name": "frequency_logistic",
+      "sources": [
+        "frequency"
+      ],
+      "parameter": 0.001,
+      "threshold": 0.7573723745627987,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.48373333333333335,
+          "average_precision": 0.7456699885960046,
+          "accuracy": 0.32941176470588235,
+          "precision": 0.8666666666666667,
+          "recall": 0.104,
+          "f1": 0.18571428571428572,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              112,
+              13
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.5125333333333333,
+          "average_precision": 0.7527403612343104,
+          "accuracy": 0.3,
+          "precision": 0.8,
+          "recall": 0.064,
+          "f1": 0.11851851851851852,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              117,
+              8
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.05,
+        "stress": 0.05
+      },
+      "objective": [
+        0.064,
+        0.4981333333333333
+      ],
+      "eligible": true
+    },
+    {
+      "name": "frequency_logistic",
+      "sources": [
+        "frequency"
+      ],
+      "parameter": 0.01,
+      "threshold": 0.9047212354149079,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.5144888888888889,
+          "average_precision": 0.764502619195508,
+          "accuracy": 0.3411764705882353,
+          "precision": 0.8823529411764706,
+          "recall": 0.12,
+          "f1": 0.2112676056338028,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              110,
+              15
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.536888888888889,
+          "average_precision": 0.7710870808789756,
+          "accuracy": 0.31176470588235294,
+          "precision": 0.8333333333333334,
+          "recall": 0.08,
+          "f1": 0.145985401459854,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              115,
+              10
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.05
+      },
+      "objective": [
+        0.08,
+        0.5256888888888889
+      ],
+      "eligible": true
+    },
+    {
+      "name": "frequency_logistic",
+      "sources": [
+        "frequency"
+      ],
+      "parameter": 0.1,
+      "threshold": 0.9673136093212505,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.5683555555555556,
+          "average_precision": 0.7934225047289747,
+          "accuracy": 0.32941176470588235,
+          "precision": 0.8666666666666667,
+          "recall": 0.104,
+          "f1": 0.18571428571428572,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              112,
+              13
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.568,
+          "average_precision": 0.7880252169396327,
+          "accuracy": 0.3235294117647059,
+          "precision": 0.8571428571428571,
+          "recall": 0.096,
+          "f1": 0.17266187050359713,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              113,
+              12
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.05
+      },
+      "objective": [
+        0.096,
+        0.5681777777777778
+      ],
+      "eligible": true
+    },
+    {
+      "name": "frequency_extra_trees",
+      "sources": [
+        "frequency"
+      ],
+      "parameter": 3,
+      "threshold": 0.7804813861849434,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.6033777777777778,
+          "average_precision": 0.8008576651465814,
+          "accuracy": 0.3176470588235294,
+          "precision": 0.8461538461538461,
+          "recall": 0.088,
+          "f1": 0.15942028985507245,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              114,
+              11
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.6046222222222224,
+          "average_precision": 0.7758610680473446,
+          "accuracy": 0.27058823529411763,
+          "precision": 0.6,
+          "recall": 0.024,
+          "f1": 0.046153846153846156,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              122,
+              3
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.1,
+        "stress": 0.1
+      },
+      "objective": [
+        0.024,
+        0.6040000000000001
+      ],
+      "eligible": true
+    },
+    {
+      "name": "frequency_extra_trees",
+      "sources": [
+        "frequency"
+      ],
+      "parameter": 8,
+      "threshold": 0.7505894915990471,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.5921777777777778,
+          "average_precision": 0.8023665424434707,
+          "accuracy": 0.3411764705882353,
+          "precision": 0.8823529411764706,
+          "recall": 0.12,
+          "f1": 0.2112676056338028,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              110,
+              15
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.5937777777777776,
+          "average_precision": 0.7749698251031363,
+          "accuracy": 0.3058823529411765,
+          "precision": 0.8181818181818182,
+          "recall": 0.072,
+          "f1": 0.1323529411764706,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              116,
+              9
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.05,
+        "stress": 0.1
+      },
+      "objective": [
+        0.072,
+        0.5929777777777777
+      ],
+      "eligible": true
+    },
+    {
+      "name": "frequency_hist_gradient",
+      "sources": [
+        "frequency"
+      ],
+      "parameter": 7,
+      "threshold": 0.8008501859016648,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.5793777777777778,
+          "average_precision": 0.7996400576139885,
+          "accuracy": 0.3235294117647059,
+          "precision": 0.8571428571428571,
+          "recall": 0.096,
+          "f1": 0.17266187050359713,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              113,
+              12
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.5466666666666666,
+          "average_precision": 0.7658414075130598,
+          "accuracy": 0.31176470588235294,
+          "precision": 0.8333333333333334,
+          "recall": 0.08,
+          "f1": 0.145985401459854,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              115,
+              10
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.1,
+        "stress": 0.1
+      },
+      "objective": [
+        0.08,
+        0.5630222222222222
+      ],
+      "eligible": true
+    },
+    {
+      "name": "frequency_hist_gradient",
+      "sources": [
+        "frequency"
+      ],
+      "parameter": 15,
+      "threshold": 0.855782538392961,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.6063999999999999,
+          "average_precision": 0.7918668567305052,
+          "accuracy": 0.32941176470588235,
+          "precision": 0.8666666666666667,
+          "recall": 0.104,
+          "f1": 0.18571428571428572,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              112,
+              13
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.5534222222222223,
+          "average_precision": 0.7560101396569577,
+          "accuracy": 0.3176470588235294,
+          "precision": 0.8461538461538461,
+          "recall": 0.088,
+          "f1": 0.15942028985507245,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              114,
+              11
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.1,
+        "stress": 0.1
+      },
+      "objective": [
+        0.088,
+        0.579911111111111
+      ],
+      "eligible": true
+    },
+    {
+      "name": "efficientnet_frequency_logistic",
+      "sources": [
+        "efficientnet_b0",
+        "frequency"
+      ],
+      "parameter": 0.001,
+      "threshold": 0.7461375447152359,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.7317333333333333,
+          "average_precision": 0.8852794892165468,
+          "accuracy": 0.4647058823529412,
+          "precision": 0.9473684210526315,
+          "recall": 0.288,
+          "f1": 0.44171779141104295,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              89,
+              36
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7333333333333333,
+          "average_precision": 0.8851277876761904,
+          "accuracy": 0.4588235294117647,
+          "precision": 0.9459459459459459,
+          "recall": 0.28,
+          "f1": 0.43209876543209874,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              90,
+              35
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.025
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "objective": [
+        0.28,
+        0.7325333333333333
+      ],
+      "eligible": true
+    },
+    {
+      "name": "efficientnet_frequency_logistic",
+      "sources": [
+        "efficientnet_b0",
+        "frequency"
+      ],
+      "parameter": 0.01,
+      "threshold": 0.758565232323738,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.7445333333333333,
+          "average_precision": 0.9011314820528842,
+          "accuracy": 0.5764705882352941,
+          "precision": 0.9649122807017544,
+          "recall": 0.44,
+          "f1": 0.6043956043956044,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              70,
+              55
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7448888888888889,
+          "average_precision": 0.9023902894896314,
+          "accuracy": 0.5705882352941176,
+          "precision": 0.9642857142857143,
+          "recall": 0.432,
+          "f1": 0.5966850828729282,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              71,
+              54
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.025,
+        "stress": 0.05
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.05,
+        "stress": 0.05
+      },
+      "objective": [
+        0.432,
+        0.7447111111111111
+      ],
+      "eligible": true
+    },
+    {
+      "name": "efficientnet_frequency_logistic",
+      "sources": [
+        "efficientnet_b0",
+        "frequency"
+      ],
+      "parameter": 0.1,
+      "threshold": 0.949101607302149,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.7278222222222223,
+          "average_precision": 0.8933326067909558,
+          "accuracy": 0.5352941176470588,
+          "precision": 0.96,
+          "recall": 0.384,
+          "f1": 0.5485714285714286,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              77,
+              48
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7169777777777778,
+          "average_precision": 0.8880241003633215,
+          "accuracy": 0.5,
+          "precision": 0.9545454545454546,
+          "recall": 0.336,
+          "f1": 0.4970414201183432,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              83,
+              42
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.025,
+        "stress": 0.025
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.1,
+        "stress": 0.1
+      },
+      "objective": [
+        0.336,
+        0.7224
+      ],
+      "eligible": true
+    },
+    {
+      "name": "efficientnet_frequency_extra_trees",
+      "sources": [
+        "efficientnet_b0",
+        "frequency"
+      ],
+      "parameter": 3,
+      "threshold": 0.7152509900626897,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.6919111111111113,
+          "average_precision": 0.8634824785155498,
+          "accuracy": 0.3588235294117647,
+          "precision": 0.9444444444444444,
+          "recall": 0.136,
+          "f1": 0.23776223776223776,
+          "false_positive_rate": 0.022222222222222223,
+          "confusion_real_ai": [
+            [
+              44,
+              1
+            ],
+            [
+              108,
+              17
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.6823111111111111,
+          "average_precision": 0.8484433309895041,
+          "accuracy": 0.37058823529411766,
+          "precision": 0.9090909090909091,
+          "recall": 0.16,
+          "f1": 0.272108843537415,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              105,
+              20
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.05
+      },
+      "objective": [
+        0.136,
+        0.6871111111111112
+      ],
+      "eligible": true
+    },
+    {
+      "name": "efficientnet_frequency_extra_trees",
+      "sources": [
+        "efficientnet_b0",
+        "frequency"
+      ],
+      "parameter": 8,
+      "threshold": 0.7099982511690486,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.6896,
+          "average_precision": 0.8650905102044237,
+          "accuracy": 0.34705882352941175,
+          "precision": 0.9375,
+          "recall": 0.12,
+          "f1": 0.2127659574468085,
+          "false_positive_rate": 0.022222222222222223,
+          "confusion_real_ai": [
+            [
+              44,
+              1
+            ],
+            [
+              110,
+              15
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.6794666666666667,
+          "average_precision": 0.83979680274545,
+          "accuracy": 0.34705882352941175,
+          "precision": 0.8888888888888888,
+          "recall": 0.128,
+          "f1": 0.22377622377622378,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              109,
+              16
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.1
+      },
+      "objective": [
+        0.12,
+        0.6845333333333333
+      ],
+      "eligible": true
+    },
+    {
+      "name": "resnet_frequency_logistic",
+      "sources": [
+        "resnet50",
+        "frequency"
+      ],
+      "parameter": 0.001,
+      "threshold": 0.764024129043366,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.7619555555555556,
+          "average_precision": 0.8836914095550884,
+          "accuracy": 0.38823529411764707,
+          "precision": 0.92,
+          "recall": 0.184,
+          "f1": 0.30666666666666664,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              102,
+              23
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7527111111111111,
+          "average_precision": 0.8682226414387693,
+          "accuracy": 0.38235294117647056,
+          "precision": 0.9166666666666666,
+          "recall": 0.176,
+          "f1": 0.2953020134228188,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              103,
+              22
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "objective": [
+        0.176,
+        0.7573333333333334
+      ],
+      "eligible": true
+    },
+    {
+      "name": "resnet_frequency_logistic",
+      "sources": [
+        "resnet50",
+        "frequency"
+      ],
+      "parameter": 0.01,
+      "threshold": 0.9347085327733201,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.7784888888888889,
+          "average_precision": 0.88979183531979,
+          "accuracy": 0.38235294117647056,
+          "precision": 0.9166666666666666,
+          "recall": 0.176,
+          "f1": 0.2953020134228188,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              103,
+              22
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7527111111111111,
+          "average_precision": 0.8779396696327468,
+          "accuracy": 0.35294117647058826,
+          "precision": 0.8947368421052632,
+          "recall": 0.136,
+          "f1": 0.2361111111111111,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              108,
+              17
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.05,
+        "stress": 0.05
+      },
+      "objective": [
+        0.136,
+        0.7656000000000001
+      ],
+      "eligible": true
+    },
+    {
+      "name": "resnet_frequency_logistic",
+      "sources": [
+        "resnet50",
+        "frequency"
+      ],
+      "parameter": 0.1,
+      "threshold": 0.9901232617194096,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.7825777777777778,
+          "average_precision": 0.8828334120303842,
+          "accuracy": 0.3941176470588235,
+          "precision": 0.9230769230769231,
+          "recall": 0.192,
+          "f1": 0.31788079470198677,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              101,
+              24
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7576888888888889,
+          "average_precision": 0.881743461076474,
+          "accuracy": 0.4,
+          "precision": 0.96,
+          "recall": 0.192,
+          "f1": 0.32,
+          "false_positive_rate": 0.022222222222222223,
+          "confusion_real_ai": [
+            [
+              44,
+              1
+            ],
+            [
+              101,
+              24
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.05,
+        "stress": 0.05
+      },
+      "objective": [
+        0.192,
+        0.7701333333333333
+      ],
+      "eligible": true
+    },
+    {
+      "name": "convnext_frequency_logistic",
+      "sources": [
+        "convnext_tiny",
+        "frequency"
+      ],
+      "parameter": 0.001,
+      "threshold": 0.8048063541712559,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.7644444444444445,
+          "average_precision": 0.8839250279420275,
+          "accuracy": 0.34705882352941175,
+          "precision": 0.8888888888888888,
+          "recall": 0.128,
+          "f1": 0.22377622377622378,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              109,
+              16
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7756444444444445,
+          "average_precision": 0.8883660837186322,
+          "accuracy": 0.3411764705882353,
+          "precision": 0.9333333333333333,
+          "recall": 0.112,
+          "f1": 0.2,
+          "false_positive_rate": 0.022222222222222223,
+          "confusion_real_ai": [
+            [
+              44,
+              1
+            ],
+            [
+              111,
+              14
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.05,
+        "stress": 0.05
+      },
+      "objective": [
+        0.112,
+        0.7700444444444445
+      ],
+      "eligible": true
+    },
+    {
+      "name": "convnext_frequency_logistic",
+      "sources": [
+        "convnext_tiny",
+        "frequency"
+      ],
+      "parameter": 0.01,
+      "threshold": 0.8411656234574373,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.7870222222222223,
+          "average_precision": 0.8919717944622907,
+          "accuracy": 0.48823529411764705,
+          "precision": 0.9523809523809523,
+          "recall": 0.32,
+          "f1": 0.47904191616766467,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              85,
+              40
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7859555555555556,
+          "average_precision": 0.8952928302944954,
+          "accuracy": 0.45294117647058824,
+          "precision": 0.9444444444444444,
+          "recall": 0.272,
+          "f1": 0.422360248447205,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              91,
+              34
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.05,
+        "stress": 0.05
+      },
+      "objective": [
+        0.272,
+        0.786488888888889
+      ],
+      "eligible": true
+    },
+    {
+      "name": "convnext_frequency_logistic",
+      "sources": [
+        "convnext_tiny",
+        "frequency"
+      ],
+      "parameter": 0.1,
+      "threshold": 0.9914048784935044,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.7712,
+          "average_precision": 0.880068550873693,
+          "accuracy": 0.4,
+          "precision": 0.9259259259259259,
+          "recall": 0.2,
+          "f1": 0.32894736842105265,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              100,
+              25
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7742222222222221,
+          "average_precision": 0.8868866940697582,
+          "accuracy": 0.40588235294117647,
+          "precision": 0.9285714285714286,
+          "recall": 0.208,
+          "f1": 0.33986928104575165,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              99,
+              26
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.05,
+        "stress": 0.05
+      },
+      "objective": [
+        0.2,
+        0.7727111111111111
+      ],
+      "eligible": true
+    },
+    {
+      "name": "all_logistic",
+      "sources": [
+        "efficientnet_b0",
+        "frequency",
+        "resnet50",
+        "convnext_tiny"
+      ],
+      "parameter": 0.001,
+      "threshold": 0.7863618373792992,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.8021333333333334,
+          "average_precision": 0.9132957049727569,
+          "accuracy": 0.4588235294117647,
+          "precision": 0.9459459459459459,
+          "recall": 0.28,
+          "f1": 0.43209876543209874,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              90,
+              35
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7932444444444444,
+          "average_precision": 0.9049728498955585,
+          "accuracy": 0.4176470588235294,
+          "precision": 0.9333333333333333,
+          "recall": 0.224,
+          "f1": 0.36129032258064514,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              97,
+              28
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.05,
+        "stress": 0.0
+      },
+      "objective": [
+        0.224,
+        0.7976888888888889
+      ],
+      "eligible": true
+    },
+    {
+      "name": "all_logistic",
+      "sources": [
+        "efficientnet_b0",
+        "frequency",
+        "resnet50",
+        "convnext_tiny"
+      ],
+      "parameter": 0.01,
+      "threshold": 0.7812122096772369,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.8104888888888889,
+          "average_precision": 0.9222238679352167,
+          "accuracy": 0.5823529411764706,
+          "precision": 0.9655172413793104,
+          "recall": 0.448,
+          "f1": 0.6120218579234973,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              69,
+              56
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7941333333333334,
+          "average_precision": 0.9176920671428905,
+          "accuracy": 0.5764705882352941,
+          "precision": 0.9649122807017544,
+          "recall": 0.44,
+          "f1": 0.6043956043956044,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              70,
+              55
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.05,
+        "stress": 0.05
+      },
+      "objective": [
+        0.44,
+        0.8023111111111112
+      ],
+      "eligible": true
+    },
+    {
+      "name": "all_logistic",
+      "sources": [
+        "efficientnet_b0",
+        "frequency",
+        "resnet50",
+        "convnext_tiny"
+      ],
+      "parameter": 0.1,
+      "threshold": 0.9058911549009485,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.8007111111111112,
+          "average_precision": 0.9204129841569139,
+          "accuracy": 0.5647058823529412,
+          "precision": 0.9636363636363636,
+          "recall": 0.424,
+          "f1": 0.5888888888888889,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              72,
+              53
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7806222222222222,
+          "average_precision": 0.9126802574323482,
+          "accuracy": 0.5705882352941176,
+          "precision": 0.9642857142857143,
+          "recall": 0.432,
+          "f1": 0.5966850828729282,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              71,
+              54
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.05,
+        "stress": 0.05
+      },
+      "objective": [
+        0.424,
+        0.7906666666666666
+      ],
+      "eligible": true
+    },
+    {
+      "name": "all_extra_trees",
+      "sources": [
+        "efficientnet_b0",
+        "frequency",
+        "resnet50",
+        "convnext_tiny"
+      ],
+      "parameter": 3,
+      "threshold": 0.708182992545994,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.7125333333333332,
+          "average_precision": 0.859744275012523,
+          "accuracy": 0.3411764705882353,
+          "precision": 0.8823529411764706,
+          "recall": 0.12,
+          "f1": 0.2112676056338028,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              110,
+              15
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7235555555555556,
+          "average_precision": 0.8721752406795342,
+          "accuracy": 0.38235294117647056,
+          "precision": 0.9166666666666666,
+          "recall": 0.176,
+          "f1": 0.2953020134228188,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              103,
+              22
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "objective": [
+        0.12,
+        0.7180444444444445
+      ],
+      "eligible": true
+    },
+    {
+      "name": "all_extra_trees",
+      "sources": [
+        "efficientnet_b0",
+        "frequency",
+        "resnet50",
+        "convnext_tiny"
+      ],
+      "parameter": 8,
+      "threshold": 0.6811724452852586,
+      "validation": {
+        "standard": {
+          "n": 170,
+          "auc": 0.7292444444444445,
+          "average_precision": 0.8747742966653762,
+          "accuracy": 0.4117647058823529,
+          "precision": 0.9310344827586207,
+          "recall": 0.216,
+          "f1": 0.35064935064935066,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              98,
+              27
+            ]
+          ]
+        },
+        "stress": {
+          "n": 170,
+          "auc": 0.7283555555555555,
+          "average_precision": 0.8770416227280267,
+          "accuracy": 0.43529411764705883,
+          "precision": 0.9393939393939394,
+          "recall": 0.248,
+          "f1": 0.3924050632911392,
+          "false_positive_rate": 0.044444444444444446,
+          "confusion_real_ai": [
+            [
+              43,
+              2
+            ],
+            [
+              94,
+              31
+            ]
+          ]
+        }
+      },
+      "food101_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "damaged_genuine_validation_fpr": {
+        "standard": 0.0,
+        "stress": 0.0
+      },
+      "objective": [
+        0.216,
+        0.7288
+      ],
+      "eligible": true
+    }
+  ],
+  "warning": "Exploratory selection using previously developed datasets. Do not use for refund decisions."
+}

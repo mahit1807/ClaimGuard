@@ -1,0 +1,591 @@
+{
+  "synthetic_only": true,
+  "split_counts": {
+    "train": {
+      "claims": 3010,
+      "simulated_fraud_claims": 400
+    },
+    "val": {
+      "claims": 780,
+      "simulated_fraud_claims": 111
+    },
+    "test": {
+      "claims": 809,
+      "simulated_fraud_claims": 107
+    }
+  },
+  "selected_model": "late_fusion",
+  "selection_rule": "Among full-modality fusion models, maximum validation fraud recall with <=5% valid-claim false flags, tie-break validation average precision.",
+  "best_unrestricted_validation_model": "late_fusion_ablation",
+  "models": {
+    "image_only": {
+      "validation": {
+        "n": 780,
+        "fraud_count": 111,
+        "auroc": 0.5849055333360266,
+        "average_precision": 0.23315079820011464,
+        "recall": 0.12612612612612611,
+        "precision": 0.3111111111111111,
+        "f1": 0.1794871794871795,
+        "false_flag_rate": 0.04633781763826607,
+        "confusion_valid_fraud": [
+          [
+            638,
+            31
+          ],
+          [
+            97,
+            14
+          ]
+        ],
+        "flagged": 45
+      },
+      "threshold": 0.759856753935011,
+      "test": {
+        "n": 809,
+        "fraud_count": 107,
+        "auroc": 0.5276579599009505,
+        "average_precision": 0.19261451948093022,
+        "recall": 0.1308411214953271,
+        "precision": 0.22580645161290322,
+        "f1": 0.16568047337278108,
+        "false_flag_rate": 0.06837606837606838,
+        "confusion_valid_fraud": [
+          [
+            654,
+            48
+          ],
+          [
+            93,
+            14
+          ]
+        ],
+        "flagged": 62
+      },
+      "test_subgroup_false_flags": {
+        "no_image": {
+          "valid_claims": 226,
+          "flagged": 0,
+          "rate": 0.0
+        },
+        "high_confirmed_valid_rate": {
+          "valid_claims": 120,
+          "flagged": 8,
+          "rate": 0.06666666666666667
+        },
+        "sparse_customer_history": {
+          "valid_claims": 138,
+          "flagged": 3,
+          "rate": 0.021739130434782608
+        }
+      }
+    },
+    "duplicate_only": {
+      "validation": {
+        "n": 780,
+        "fraud_count": 111,
+        "auroc": 0.572031672928534,
+        "average_precision": 0.2293740815479946,
+        "recall": 0.15315315315315314,
+        "precision": 0.7391304347826086,
+        "f1": 0.2537313432835821,
+        "false_flag_rate": 0.008968609865470852,
+        "confusion_valid_fraud": [
+          [
+            663,
+            6
+          ],
+          [
+            94,
+            17
+          ]
+        ],
+        "flagged": 23
+      },
+      "threshold": 0.44889276790685256,
+      "test": {
+        "n": 809,
+        "fraud_count": 107,
+        "auroc": 0.555988231221876,
+        "average_precision": 0.21528050310728825,
+        "recall": 0.12149532710280374,
+        "precision": 0.65,
+        "f1": 0.2047244094488189,
+        "false_flag_rate": 0.009971509971509971,
+        "confusion_valid_fraud": [
+          [
+            695,
+            7
+          ],
+          [
+            94,
+            13
+          ]
+        ],
+        "flagged": 20
+      },
+      "test_subgroup_false_flags": {
+        "no_image": {
+          "valid_claims": 226,
+          "flagged": 0,
+          "rate": 0.0
+        },
+        "high_confirmed_valid_rate": {
+          "valid_claims": 120,
+          "flagged": 0,
+          "rate": 0.0
+        },
+        "sparse_customer_history": {
+          "valid_claims": 138,
+          "flagged": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "behavior_logistic": {
+      "validation": {
+        "n": 780,
+        "fraud_count": 111,
+        "auroc": 0.7926042634562813,
+        "average_precision": 0.4206610201302947,
+        "recall": 0.3063063063063063,
+        "precision": 0.5074626865671642,
+        "f1": 0.38202247191011235,
+        "false_flag_rate": 0.04932735426008968,
+        "confusion_valid_fraud": [
+          [
+            636,
+            33
+          ],
+          [
+            77,
+            34
+          ]
+        ],
+        "flagged": 67
+      },
+      "threshold": 0.7494853075667618,
+      "test": {
+        "n": 809,
+        "fraud_count": 107,
+        "auroc": 0.8071864099901483,
+        "average_precision": 0.4704080099066942,
+        "recall": 0.2897196261682243,
+        "precision": 0.6326530612244898,
+        "f1": 0.3974358974358974,
+        "false_flag_rate": 0.02564102564102564,
+        "confusion_valid_fraud": [
+          [
+            684,
+            18
+          ],
+          [
+            76,
+            31
+          ]
+        ],
+        "flagged": 49
+      },
+      "test_subgroup_false_flags": {
+        "no_image": {
+          "valid_claims": 226,
+          "flagged": 7,
+          "rate": 0.030973451327433628
+        },
+        "high_confirmed_valid_rate": {
+          "valid_claims": 120,
+          "flagged": 0,
+          "rate": 0.0
+        },
+        "sparse_customer_history": {
+          "valid_claims": 138,
+          "flagged": 3,
+          "rate": 0.021739130434782608
+        }
+      }
+    },
+    "behavior_xgboost": {
+      "validation": {
+        "n": 780,
+        "fraud_count": 111,
+        "auroc": 0.7984082737445967,
+        "average_precision": 0.4254208234358563,
+        "recall": 0.32432432432432434,
+        "precision": 0.5217391304347826,
+        "f1": 0.4,
+        "false_flag_rate": 0.04932735426008968,
+        "confusion_valid_fraud": [
+          [
+            636,
+            33
+          ],
+          [
+            75,
+            36
+          ]
+        ],
+        "flagged": 69
+      },
+      "threshold": 0.7511530518531799,
+      "test": {
+        "n": 809,
+        "fraud_count": 107,
+        "auroc": 0.8043906595308464,
+        "average_precision": 0.4689814112529375,
+        "recall": 0.27102803738317754,
+        "precision": 0.6590909090909091,
+        "f1": 0.3841059602649007,
+        "false_flag_rate": 0.021367521367521368,
+        "confusion_valid_fraud": [
+          [
+            687,
+            15
+          ],
+          [
+            78,
+            29
+          ]
+        ],
+        "flagged": 44
+      },
+      "test_subgroup_false_flags": {
+        "no_image": {
+          "valid_claims": 226,
+          "flagged": 7,
+          "rate": 0.030973451327433628
+        },
+        "high_confirmed_valid_rate": {
+          "valid_claims": 120,
+          "flagged": 0,
+          "rate": 0.0
+        },
+        "sparse_customer_history": {
+          "valid_claims": 138,
+          "flagged": 4,
+          "rate": 0.028985507246376812
+        }
+      }
+    },
+    "early_fusion_logistic": {
+      "validation": {
+        "n": 780,
+        "fraud_count": 111,
+        "auroc": 0.8315355714458853,
+        "average_precision": 0.497717108541772,
+        "recall": 0.36936936936936937,
+        "precision": 0.5540540540540541,
+        "f1": 0.44324324324324327,
+        "false_flag_rate": 0.04932735426008968,
+        "confusion_valid_fraud": [
+          [
+            636,
+            33
+          ],
+          [
+            70,
+            41
+          ]
+        ],
+        "flagged": 74
+      },
+      "threshold": 0.7299613853472103,
+      "test": {
+        "n": 809,
+        "fraud_count": 107,
+        "auroc": 0.7705620789732939,
+        "average_precision": 0.45716299498280627,
+        "recall": 0.3925233644859813,
+        "precision": 0.5121951219512195,
+        "f1": 0.4444444444444444,
+        "false_flag_rate": 0.05698005698005698,
+        "confusion_valid_fraud": [
+          [
+            662,
+            40
+          ],
+          [
+            65,
+            42
+          ]
+        ],
+        "flagged": 82
+      },
+      "test_subgroup_false_flags": {
+        "no_image": {
+          "valid_claims": 226,
+          "flagged": 7,
+          "rate": 0.030973451327433628
+        },
+        "high_confirmed_valid_rate": {
+          "valid_claims": 120,
+          "flagged": 2,
+          "rate": 0.016666666666666666
+        },
+        "sparse_customer_history": {
+          "valid_claims": 138,
+          "flagged": 5,
+          "rate": 0.036231884057971016
+        }
+      }
+    },
+    "early_fusion_random_forest": {
+      "validation": {
+        "n": 780,
+        "fraud_count": 111,
+        "auroc": 0.8128307679877186,
+        "average_precision": 0.4226103269781265,
+        "recall": 0.22522522522522523,
+        "precision": 0.43103448275862066,
+        "f1": 0.2958579881656805,
+        "false_flag_rate": 0.04932735426008968,
+        "confusion_valid_fraud": [
+          [
+            636,
+            33
+          ],
+          [
+            86,
+            25
+          ]
+        ],
+        "flagged": 58
+      },
+      "threshold": 0.669988287378684,
+      "test": {
+        "n": 809,
+        "fraud_count": 107,
+        "auroc": 0.7731980722634928,
+        "average_precision": 0.3761708336336248,
+        "recall": 0.27102803738317754,
+        "precision": 0.3918918918918919,
+        "f1": 0.32044198895027626,
+        "false_flag_rate": 0.0641025641025641,
+        "confusion_valid_fraud": [
+          [
+            657,
+            45
+          ],
+          [
+            78,
+            29
+          ]
+        ],
+        "flagged": 74
+      },
+      "test_subgroup_false_flags": {
+        "no_image": {
+          "valid_claims": 226,
+          "flagged": 2,
+          "rate": 0.008849557522123894
+        },
+        "high_confirmed_valid_rate": {
+          "valid_claims": 120,
+          "flagged": 7,
+          "rate": 0.058333333333333334
+        },
+        "sparse_customer_history": {
+          "valid_claims": 138,
+          "flagged": 4,
+          "rate": 0.028985507246376812
+        }
+      }
+    },
+    "early_fusion_xgboost": {
+      "validation": {
+        "n": 780,
+        "fraud_count": 111,
+        "auroc": 0.8182711859841906,
+        "average_precision": 0.4260435846416867,
+        "recall": 0.2702702702702703,
+        "precision": 0.47619047619047616,
+        "f1": 0.3448275862068966,
+        "false_flag_rate": 0.04932735426008968,
+        "confusion_valid_fraud": [
+          [
+            636,
+            33
+          ],
+          [
+            81,
+            30
+          ]
+        ],
+        "flagged": 63
+      },
+      "threshold": 0.7564380168914795,
+      "test": {
+        "n": 809,
+        "fraud_count": 107,
+        "auroc": 0.7732779508480444,
+        "average_precision": 0.3637071246789991,
+        "recall": 0.2897196261682243,
+        "precision": 0.3875,
+        "f1": 0.3315508021390374,
+        "false_flag_rate": 0.0698005698005698,
+        "confusion_valid_fraud": [
+          [
+            653,
+            49
+          ],
+          [
+            76,
+            31
+          ]
+        ],
+        "flagged": 80
+      },
+      "test_subgroup_false_flags": {
+        "no_image": {
+          "valid_claims": 226,
+          "flagged": 4,
+          "rate": 0.017699115044247787
+        },
+        "high_confirmed_valid_rate": {
+          "valid_claims": 120,
+          "flagged": 8,
+          "rate": 0.06666666666666667
+        },
+        "sparse_customer_history": {
+          "valid_claims": 138,
+          "flagged": 4,
+          "rate": 0.028985507246376812
+        }
+      }
+    },
+    "late_fusion_ablation": {
+      "validation": {
+        "n": 780,
+        "fraud_count": 111,
+        "auroc": 0.8302427988526644,
+        "average_precision": 0.5322202649631624,
+        "recall": 0.40540540540540543,
+        "precision": 0.5769230769230769,
+        "f1": 0.47619047619047616,
+        "false_flag_rate": 0.04932735426008968,
+        "confusion_valid_fraud": [
+          [
+            636,
+            33
+          ],
+          [
+            66,
+            45
+          ]
+        ],
+        "flagged": 78
+      },
+      "threshold": 0.5272851405148715,
+      "weights": [
+        0.25,
+        0.0,
+        0.75
+      ],
+      "test": {
+        "n": 809,
+        "fraud_count": 107,
+        "auroc": 0.8186356737758606,
+        "average_precision": 0.4958306240215656,
+        "recall": 0.308411214953271,
+        "precision": 0.6346153846153846,
+        "f1": 0.41509433962264153,
+        "false_flag_rate": 0.027065527065527065,
+        "confusion_valid_fraud": [
+          [
+            683,
+            19
+          ],
+          [
+            74,
+            33
+          ]
+        ],
+        "flagged": 52
+      },
+      "test_subgroup_false_flags": {
+        "no_image": {
+          "valid_claims": 226,
+          "flagged": 5,
+          "rate": 0.022123893805309734
+        },
+        "high_confirmed_valid_rate": {
+          "valid_claims": 120,
+          "flagged": 0,
+          "rate": 0.0
+        },
+        "sparse_customer_history": {
+          "valid_claims": 138,
+          "flagged": 4,
+          "rate": 0.028985507246376812
+        }
+      }
+    },
+    "late_fusion": {
+      "validation": {
+        "n": 780,
+        "fraud_count": 111,
+        "auroc": 0.8307410549563015,
+        "average_precision": 0.5047252069436631,
+        "recall": 0.3963963963963964,
+        "precision": 0.5714285714285714,
+        "f1": 0.46808510638297873,
+        "false_flag_rate": 0.04932735426008968,
+        "confusion_valid_fraud": [
+          [
+            636,
+            33
+          ],
+          [
+            67,
+            44
+          ]
+        ],
+        "flagged": 77
+      },
+      "threshold": 0.6012606664377099,
+      "weights": [
+        0.5,
+        0.25,
+        0.25
+      ],
+      "test": {
+        "n": 809,
+        "fraud_count": 107,
+        "auroc": 0.8056953430785206,
+        "average_precision": 0.5069390721258173,
+        "recall": 0.308411214953271,
+        "precision": 0.5789473684210527,
+        "f1": 0.4024390243902439,
+        "false_flag_rate": 0.03418803418803419,
+        "confusion_valid_fraud": [
+          [
+            678,
+            24
+          ],
+          [
+            74,
+            33
+          ]
+        ],
+        "flagged": 57
+      },
+      "test_subgroup_false_flags": {
+        "no_image": {
+          "valid_claims": 226,
+          "flagged": 9,
+          "rate": 0.03982300884955752
+        },
+        "high_confirmed_valid_rate": {
+          "valid_claims": 120,
+          "flagged": 1,
+          "rate": 0.008333333333333333
+        },
+        "sparse_customer_history": {
+          "valid_claims": 138,
+          "flagged": 4,
+          "rate": 0.028985507246376812
+        }
+      }
+    }
+  },
+  "warning": "Synthetic behavioural relationships and resampled image scores. Metrics do not establish effectiveness on customers or real refunds."
+}

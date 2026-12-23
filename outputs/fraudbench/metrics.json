@@ -1,0 +1,236 @@
+{
+  "model": "ImageNet ResNet18 (frozen) + class-balanced LogisticRegression",
+  "device": "cpu",
+  "counts": {
+    "train": 392,
+    "val": 170,
+    "test": 157
+  },
+  "holdout_generator": "wan2.7-image-pro",
+  "threshold_from_validation": 0.9974315806921598,
+  "validation_fpr_target": 0.05,
+  "validation": {
+    "n": 170,
+    "accuracy": 0.37058823529411766,
+    "precision": 0.9090909090909091,
+    "recall": 0.16,
+    "f1": 0.272108843537415,
+    "auc": 0.7454222222222222,
+    "average_precision": 0.8797373653681783,
+    "false_positive_rate": 0.044444444444444446,
+    "confusion_real_ai": [
+      [
+        43,
+        2
+      ],
+      [
+        105,
+        20
+      ]
+    ]
+  },
+  "test_default_threshold": {
+    "n": 157,
+    "accuracy": 0.5796178343949044,
+    "precision": 0.875,
+    "recall": 0.49122807017543857,
+    "f1": 0.6292134831460674,
+    "auc": 0.7160342717258262,
+    "average_precision": 0.8601769674287135,
+    "false_positive_rate": 0.18604651162790697,
+    "confusion_real_ai": [
+      [
+        35,
+        8
+      ],
+      [
+        58,
+        56
+      ]
+    ]
+  },
+  "test_selected_threshold": {
+    "n": 157,
+    "accuracy": 0.34394904458598724,
+    "precision": 0.8666666666666667,
+    "recall": 0.11403508771929824,
+    "f1": 0.20155038759689922,
+    "auc": 0.7160342717258262,
+    "average_precision": 0.8601769674287135,
+    "false_positive_rate": 0.046511627906976744,
+    "confusion_real_ai": [
+      [
+        41,
+        2
+      ],
+      [
+        101,
+        13
+      ]
+    ]
+  },
+  "test_real_damaged_fpr": 0.08333333333333333,
+  "test_per_generator": {
+    "gpt-image-2": {
+      "n": 62,
+      "accuracy": 0.6935483870967742,
+      "precision": 0.5,
+      "recall": 0.10526315789473684,
+      "f1": 0.17391304347826086,
+      "auc": 0.6744186046511628,
+      "average_precision": 0.5118485764489555,
+      "false_positive_rate": 0.046511627906976744,
+      "confusion_real_ai": [
+        [
+          41,
+          2
+        ],
+        [
+          17,
+          2
+        ]
+      ]
+    },
+    "grok-imagine-image": {
+      "n": 62,
+      "accuracy": 0.6774193548387096,
+      "precision": 0.3333333333333333,
+      "recall": 0.05263157894736842,
+      "f1": 0.09090909090909091,
+      "auc": 0.7527539779681762,
+      "average_precision": 0.5330268534973239,
+      "false_positive_rate": 0.046511627906976744,
+      "confusion_real_ai": [
+        [
+          41,
+          2
+        ],
+        [
+          18,
+          1
+        ]
+      ]
+    },
+    "nano-banana-2": {
+      "n": 62,
+      "accuracy": 0.6774193548387096,
+      "precision": 0.3333333333333333,
+      "recall": 0.05263157894736842,
+      "f1": 0.09090909090909091,
+      "auc": 0.6731946144430844,
+      "average_precision": 0.5108698374213796,
+      "false_positive_rate": 0.046511627906976744,
+      "confusion_real_ai": [
+        [
+          41,
+          2
+        ],
+        [
+          18,
+          1
+        ]
+      ]
+    },
+    "qwen-image-2.0-pro": {
+      "n": 62,
+      "accuracy": 0.7419354838709677,
+      "precision": 0.7142857142857143,
+      "recall": 0.2631578947368421,
+      "f1": 0.38461538461538464,
+      "auc": 0.824969400244798,
+      "average_precision": 0.6718754351498883,
+      "false_positive_rate": 0.046511627906976744,
+      "confusion_real_ai": [
+        [
+          41,
+          2
+        ],
+        [
+          14,
+          5
+        ]
+      ]
+    },
+    "qwen-image-edit-max": {
+      "n": 62,
+      "accuracy": 0.6935483870967742,
+      "precision": 0.5,
+      "recall": 0.10526315789473684,
+      "f1": 0.17391304347826086,
+      "auc": 0.736842105263158,
+      "average_precision": 0.5845318195815565,
+      "false_positive_rate": 0.046511627906976744,
+      "confusion_real_ai": [
+        [
+          41,
+          2
+        ],
+        [
+          17,
+          2
+        ]
+      ]
+    },
+    "wan2.7-image-pro": {
+      "n": 62,
+      "accuracy": 0.6935483870967742,
+      "precision": 0.5,
+      "recall": 0.10526315789473684,
+      "f1": 0.17391304347826086,
+      "auc": 0.6340269277845776,
+      "average_precision": 0.4643778868419028,
+      "false_positive_rate": 0.046511627906976744,
+      "confusion_real_ai": [
+        [
+          41,
+          2
+        ],
+        [
+          17,
+          2
+        ]
+      ]
+    }
+  },
+  "warning": "Research only. Image provenance score is not proof of fraud. Dataset-level results, no genuine platform histories.",
+  "dimension_only_test": {
+    "n": 157,
+    "accuracy": 0.8789808917197452,
+    "precision": 1.0,
+    "recall": 0.8333333333333334,
+    "f1": 0.9090909090909091,
+    "auc": 0.8333333333333333,
+    "average_precision": 0.9525334227944874,
+    "false_positive_rate": 0.0,
+    "confusion_real_ai": [
+      [
+        43,
+        0
+      ],
+      [
+        19,
+        95
+      ]
+    ]
+  },
+  "test_resized_jpeg75": {
+    "n": 157,
+    "accuracy": 0.33121019108280253,
+    "precision": 0.9090909090909091,
+    "recall": 0.08771929824561403,
+    "f1": 0.16,
+    "auc": 0.7211342309261526,
+    "average_precision": 0.8642967355999502,
+    "false_positive_rate": 0.023255813953488372,
+    "confusion_real_ai": [
+      [
+        42,
+        1
+      ],
+      [
+        104,
+        10
+      ]
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "method": "Frozen EfficientNet-B0 + class-balanced logistic regression with additional real food photos",
+  "food101_additional_train": 120,
+  "food101_additional_validation": 40,
+  "fraudbench_train": 392,
+  "fraudbench_validation": 170,
+  "fraudbench_test": 157,
+  "C": 0.01,
+  "threshold": 0.7634571739314832,
+  "validation_fraudbench": {
+    "standard": {
+      "n": 170,
+      "auc": 0.7692444444444445,
+      "average_precision": 0.9116997639005037,
+      "accuracy": 0.5352941176470588,
+      "precision": 0.96,
+      "recall": 0.384,
+      "f1": 0.5485714285714286,
+      "false_positive_rate": 0.044444444444444446,
+      "confusion_real_ai": [
+        [
+          43,
+          2
+        ],
+        [
+          77,
+          48
+        ]
+      ]
+    },
+    "stress": {
+      "n": 170,
+      "auc": 0.7642666666666665,
+      "average_precision": 0.9111743872093283,
+      "accuracy": 0.5529411764705883,
+      "precision": 0.9622641509433962,
+      "recall": 0.408,
+      "f1": 0.5730337078651685,
+      "false_positive_rate": 0.044444444444444446,
+      "confusion_real_ai": [
+        [
+          43,
+          2
+        ],
+        [
+          74,
+          51
+        ]
+      ]
+    }
+  },
+  "validation_food101_fpr": {
+    "standard": 0.025,
+    "stress": 0.025
+  },
+  "validation_objective": {
+    "minimum_recall": 0.384,
+    "mean_auc": 0.7667555555555555
+  },
+  "previous_model": {
+    "standard": {
+      "fraudbench_test": {
+        "n": 157,
+        "auc": 0.7146062831497347,
+        "average_precision": 0.8760369480591187,
+        "accuracy": 0.4840764331210191,
+        "precision": 0.9230769230769231,
+        "recall": 0.3157894736842105,
+        "f1": 0.47058823529411764,
+        "false_positive_rate": 0.06976744186046512,
+        "confusion_real_ai": [
+          [
+            40,
+            3
+          ],
+          [
+            78,
+            36
+          ]
+        ],
+        "damaged_genuine_fpr": 0.041666666666666664,
+        "unseen_generator_recall": 0.2631578947368421
+      },
+      "food101_external_false_flags": 15,
+      "food101_external_count": 60,
+      "food101_external_fpr": 0.25,
+      "new_food101_validation_fpr": 0.125
+    },
+    "stress": {
+      "fraudbench_test": {
+        "n": 157,
+        "auc": 0.7158302733578132,
+        "average_precision": 0.8690089412685355,
+        "accuracy": 0.46496815286624205,
+        "precision": 0.8947368421052632,
+        "recall": 0.2982456140350877,
+        "f1": 0.4473684210526316,
+        "false_positive_rate": 0.09302325581395349,
+        "confusion_real_ai": [
+          [
+            39,
+            4
+          ],
+          [
+            80,
+            34
+          ]
+        ],
+        "damaged_genuine_fpr": 0.08333333333333333,
+        "unseen_generator_recall": 0.21052631578947367
+      },
+      "food101_external_false_flags": 17,
+      "food101_external_count": 60,
+      "food101_external_fpr": 0.2833333333333333,
+      "new_food101_validation_fpr": 0.175
+    }
+  },
+  "augmented_model": {
+    "standard": {
+      "fraudbench_test": {
+        "n": 157,
+        "auc": 0.67890656874745,
+        "average_precision": 0.8621433315320809,
+        "accuracy": 0.4968152866242038,
+        "precision": 0.9069767441860465,
+        "recall": 0.34210526315789475,
+        "f1": 0.4968152866242038,
+        "false_positive_rate": 0.09302325581395349,
+        "confusion_real_ai": [
+          [
+            39,
+            4
+          ],
+          [
+            75,
+            39
+          ]
+        ],
+        "damaged_genuine_fpr": 0.08333333333333333,
+        "unseen_generator_recall": 0.3157894736842105
+      },
+      "food101_external_false_flags": 1,
+      "food101_external_count": 60,
+      "food101_external_fpr": 0.016666666666666666,
+      "new_food101_validation_fpr": 0.025
+    },
+    "stress": {
+      "fraudbench_test": {
+        "n": 157,
+        "auc": 0.6815585475316198,
+        "average_precision": 0.8560547447448011,
+        "accuracy": 0.4968152866242038,
+        "precision": 0.9069767441860465,
+        "recall": 0.34210526315789475,
+        "f1": 0.4968152866242038,
+        "false_positive_rate": 0.09302325581395349,
+        "confusion_real_ai": [
+          [
+            39,
+            4
+          ],
+          [
+            75,
+            39
+          ]
+        ],
+        "damaged_genuine_fpr": 0.08333333333333333,
+        "unseen_generator_recall": 0.2631578947368421
+      },
+      "food101_external_false_flags": 1,
+      "food101_external_count": 60,
+      "food101_external_fpr": 0.016666666666666666,
+      "new_food101_validation_fpr": 0.025
+    }
+  },
+  "warning": "Exploratory comparison, since FraudBench test and Food101 external outcomes motivated this follow-up. A new locked test set is required for final validation."
+}

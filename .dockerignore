@@ -1,0 +1,17 @@
+.git
+.codex
+.venv
+**/__pycache__
+**/node_modules
+portal/frontend/dist
+data
+outputs/portal
+outputs/demo
+outputs/real.png
+outputs/ai.png
+outputs/fraudbench
+outputs/optimized
+outputs/phase5
+outputs/phase6/screenshots
+*.zip
+.tmp

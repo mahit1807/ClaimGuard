@@ -1,0 +1,26 @@
+{
+  "synthetic": true,
+  "seed": 42,
+  "orders": 100000,
+  "customers": 6000,
+  "restaurants": 180,
+  "claims": 4599,
+  "simulated_fraud_claims": 618,
+  "image_scores": 3130,
+  "duplicate_events": 178,
+  "period": {
+    "start": 1735689600,
+    "train_end": 1756425600,
+    "validation_end": 1761609600,
+    "end": 1767225600
+  },
+  "image_pool_sizes": {
+    "train_0": 112,
+    "train_1": 280,
+    "val_0": 45,
+    "val_1": 125,
+    "test_0": 43,
+    "test_1": 114
+  },
+  "warning": "Synthetic generator assumptions. Results do not establish real refund fraud detection efficacy."
+}

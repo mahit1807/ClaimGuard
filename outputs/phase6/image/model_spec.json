@@ -1,0 +1,13 @@
+{
+  "name": "all_logistic",
+  "feature_sources": [
+    "efficientnet_b0",
+    "frequency",
+    "resnet50",
+    "convnext_tiny"
+  ],
+  "threshold": 0.7812122096772369,
+  "quality": 90,
+  "size": 320,
+  "warning": "Experimental candidate. No refund decisions."
+}

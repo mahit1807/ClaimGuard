@@ -1,0 +1,22 @@
+data/
+outputs/*
+!outputs/fraudbench/
+!outputs/optimized/
+!outputs/augmented/
+!outputs/phase4/
+!outputs/phase5/
+!outputs/phase6/
+# Never include a live workspace/current user evidence.
+outputs/phase4/*-wal
+outputs/phase4/*-shm
+outputs/phase4/*-journal
+outputs/phase6/**/__pycache__/
+outputs/phase6/**/*.tmp
+.venv/
+__pycache__/
+*.pyc
+*.zip
+.codex/
+.tmp/
+portal/frontend/node_modules/
+portal/frontend/dist/
